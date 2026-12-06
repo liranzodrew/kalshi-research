@@ -1,0 +1,3 @@
+# recorder.py and watch.py only; everything else is the Python standard library
+websockets>=13
+cryptography>=42
